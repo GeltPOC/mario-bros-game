@@ -1,0 +1,13 @@
+{
+  "name": "mario-bros-game",
+  "version": "1.0.0",
+  "description": "Mario Bros Game - Pure HTML/CSS/JS",
+  "scripts": {
+    "start": "npx serve . -l 3000",
+    "dev": "npx serve . -l 3000"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "serve": "^14.0.0"
+  }
+}
